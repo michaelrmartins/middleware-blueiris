@@ -1,0 +1,7 @@
+node_modules/
+*.log
+.env
+config.ini
+cameras_data.json
+.DS_Store
+.claude
